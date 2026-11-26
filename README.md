@@ -1,8 +1,8 @@
 # hola, soy Diego Vera 
 
-Estudiante de ingeniería de sistemas en la **Universidad de la Costa (CUC)**
-5 semestre 
-correo: dvera@cuc.edu.co
+Estudiante de ingeniería de sistemas en la **Universidad de la Costa (CUC)**,
+5 semestre, 
+correo: dvera@cuc.edu.co,
 Barranquilla, Colombia
 
 ## Sobre mi 
