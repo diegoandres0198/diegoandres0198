@@ -1,16 +1,16 @@
-## Hi there 👋
+# hola, soy Diego Vera 
 
-<!--
-**diegoandres0198/diegoandres0198** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Estudiante de ingeniería de sistemas en la **Universidad de la Costa (CUC)**
+5 semestre 
+Barranquilla, Colombia
 
-Here are some ideas to get you started:
+## Sobre mi 
+- Me interesa el desarrollo web y la nube 
+- Actualmente aprendiendo AWS, despliegue con GitHub Actions y estructuras de datos
+- Me gusta jugar basquetbol y escuchar música.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Tech stack
+Python · TypeScript · React · Git · GitHub · AWS
+## Proyectos 
+ligamax: plataforma de streaming de contenido deportivo 
+
