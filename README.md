@@ -12,7 +12,13 @@ Barranquilla, Colombia
 
 ## Tech stack
 Python · TypeScript · React · Git · GitHub · AWS
+
 ## Proyectos 
-ligamax: plataforma de streaming de contenido deportivo 
+ligamax: plataforma de streaming de contenido deportivo
+
+<p align="center">
+  <img src="https://media.giphy.com/media/flXG8aoRfzZAs/giphy.gif" width="450" alt="Fútbol" />
+</p>
+
 
 
