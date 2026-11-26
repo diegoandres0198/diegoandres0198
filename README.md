@@ -2,6 +2,7 @@
 
 Estudiante de ingeniería de sistemas en la **Universidad de la Costa (CUC)**
 5 semestre 
+correo: dvera@cuc.edu.co
 Barranquilla, Colombia
 
 ## Sobre mi 
@@ -13,4 +14,5 @@ Barranquilla, Colombia
 Python · TypeScript · React · Git · GitHub · AWS
 ## Proyectos 
 ligamax: plataforma de streaming de contenido deportivo 
+
 
